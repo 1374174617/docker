@@ -1,0 +1,8 @@
+[
+  {
+    "id": "node1",
+    "host": "192.0.2.10",
+    "user": "admin",
+    "password": "password"
+  }
+]
